@@ -6,7 +6,7 @@
 
 ## Project Overview
 
-What can a submission date tell us about a student's experience in a course? EduInsight brings together five tables from The Open University. Start by reading each table, then choose a question about enrolment, assessments or academic outcomes.
+What can a submission date tell us about a student's experience in a course? EduInsight brings together five tables from The Open University. Start by reading each table, then choose a question about enrollment, assessments or academic outcomes.
 
 ## Problem Statement
 
@@ -14,7 +14,7 @@ A student can take several courses or repeat a course. A single assessment score
 
 ## Objectives
 
-- Distinguish a student, a course enrolment and an assessment submission.
+- Distinguish a student, a course enrollment and an assessment submission.
 - Identify data quality concerns and explain how they affect comparisons.
 - Communicate a finding through a clear chart and a short interpretation.
 
